@@ -1,0 +1,61 @@
+id,nazwa,minuty,energia,miejsce,z_kim,pogoda,kategoria
+A01,Spacer po osiedlu,15,średnia,na zewnątrz,sam,bez deszczu,ruch
+A02,Szybki spacer do sklepu po owoce,10,średnia,na zewnątrz,sam,bez deszczu,ruch
+A03,"Spacer z muzyką sprzed lat",15,mała,na zewnątrz,sam,bez deszczu,muzyka
+A04,Rozciąganie przy muzyce,10,mała,dom,sam,każda,ruch
+A05,10 minut jogi z filmem instruktażowym,10,średnia,dom,sam,każda,ruch
+A06,Seria 20 przysiadów i 10 pompek,5,duża,dom,sam,każda,ruch
+A07,Skakanka albo pajacyki przez 5 minut,5,duża,dom,sam,każda,ruch
+A08,Szybka przejażdżka rowerem miejskim,15,duża,na zewnątrz,sam,bez deszczu,ruch
+A09,Wejście po schodach na najwyższe piętro i z powrotem,5,duża,dom,sam,każda,ruch
+A10,Trening brzucha 7 minut,10,duża,dom,sam,każda,ruch
+A11,Krótka medytacja oddechowa,5,mała,dom,sam,każda,spokój
+A12,Leżenie i słuchanie jednej płyty bez telefonu,15,mała,dom,sam,każda,muzyka
+A13,Zaparzenie herbaty i wypicie jej przy oknie,10,mała,dom,sam,każda,spokój
+A14,Krótka drzemka z budzikiem na 15 minut,15,mała,dom,sam,każda,spokój
+A15,Prysznic z ulubioną playlistą,10,mała,dom,sam,każda,spokój
+A16,Przeczytanie jednego rozdziału książki,15,mała,dom,sam,każda,nauka
+A17,Przeczytanie jednego długiego artykułu z zapisanych,10,mała,dom,sam,każda,nauka
+A18,Lekcja w aplikacji do nauki języka,10,średnia,dom,sam,każda,nauka
+A19,Powtórka 20 fiszek na najbliższe kolokwium,10,średnia,dom,sam,każda,nauka
+A20,Rozpisanie planu na jutro na kartce,5,mała,dom,sam,każda,porządek
+A21,Ogarnięcie biurka,10,średnia,dom,sam,każda,porządek
+A22,Wyrzucenie 10 niepotrzebnych rzeczy,10,średnia,dom,sam,każda,porządek
+A23,Poskładanie prania,10,mała,dom,sam,każda,porządek
+A24,Umycie naczyń z podcastem,10,mała,dom,sam,każda,porządek
+A25,Podlanie i przesadzenie roślin,15,średnia,dom,sam,każda,porządek
+A26,Szkic albo doodle w zeszycie,10,mała,dom,sam,każda,kreatywność
+A27,Napisanie 5 zdań w dzienniku,5,mała,dom,sam,każda,kreatywność
+A28,Nauka 3 akordów na gitarze lub ukulele,15,średnia,dom,sam,każda,muzyka
+A29,Ułożenie playlisty na weekend,10,mała,dom,sam,każda,muzyka
+A30,Zrobienie 5 zdjęć ciekawych detali w okolicy,15,średnia,na zewnątrz,sam,bez deszczu,kreatywność
+A31,Ugotowanie prostego zdrowego obiadu,15,średnia,dom,sam,każda,gotowanie
+A32,"Zrobienie smoothie z tego, co jest w lodówce",5,mała,dom,sam,każda,gotowanie
+A33,Upieczenie tostów francuskich,15,średnia,dom,sam,każda,gotowanie
+A34,Przygotowanie lunchboxa na jutro,15,średnia,dom,sam,każda,gotowanie
+A35,Ułożenie 100 elementów puzzli,15,mała,dom,sam,każda,gry
+A36,Sudoku albo krzyżówka na papierze,10,mała,dom,sam,każda,gry
+A37,Telefon do babci albo dziadka,10,mała,dom,sam,każda,ludzie
+A38,Napisanie wiadomości do dawno niewidzianej osoby,5,mała,dom,sam,każda,ludzie
+A39,"Głosówka do przyjaciela z pytaniem, co u niego",5,mała,dom,sam,każda,ludzie
+A40,Szybka kawa ze znajomym,15,średnia,na zewnątrz,ze znajomymi,każda,ludzie
+A41,Wspólny spacer ze znajomym,15,średnia,na zewnątrz,ze znajomymi,bez deszczu,ludzie
+A42,Partia szachów ze współlokatorem,15,mała,dom,ze znajomymi,każda,gry
+A43,Wspólne gotowanie kolacji,15,średnia,dom,ze znajomymi,każda,gotowanie
+A44,Rzucanie piłką do kosza na podwórku,15,duża,na zewnątrz,ze znajomymi,bez deszczu,ruch
+A45,Partyjka w karty albo Uno,15,mała,dom,ze znajomymi,każda,gry
+A46,Wspólna nauka do kolokwium przez 15 minut,15,średnia,dom,ze znajomymi,każda,nauka
+A47,Rozmowa przy herbacie bez telefonów,15,mała,dom,ze znajomymi,każda,ludzie
+A48,Wyjście razem do sklepu po przekąski,10,średnia,na zewnątrz,ze znajomymi,każda,ludzie
+A49,Trening w parze: 3 rundy ćwiczeń,15,duża,dom,ze znajomymi,każda,ruch
+A50,Bieg rekreacyjny dookoła parku,15,duża,na zewnątrz,sam,bez deszczu,ruch
+A51,Wizyta w najbliższej bibliotece,15,średnia,na zewnątrz,sam,każda,nauka
+A52,Odwiedzenie nowej kawiarni w okolicy,15,średnia,na zewnątrz,ze znajomymi,każda,ludzie
+A53,Zakupy na targu lub w warzywniaku,15,średnia,na zewnątrz,sam,każda,gotowanie
+A54,"Karmienie kaczek w parku (owsianką, nie chlebem)",15,mała,na zewnątrz,sam,bez deszczu,spokój
+A55,Spacer z psem sąsiada albo własnym,15,średnia,na zewnątrz,sam,bez deszczu,ruch
+A56,Obejrzenie zachodu słońca z balkonu,10,mała,dom,sam,bez deszczu,spokój
+A57,Rozwiązanie jednego zadania programistycznego,15,duża,dom,sam,każda,nauka
+A58,"Zapisanie 3 dobrych rzeczy z dzisiaj",5,mała,dom,sam,każda,spokój
+A59,Zrobienie origami według instrukcji,10,mała,dom,sam,każda,kreatywność
+A60,Taniec do trzech ulubionych piosenek,10,duża,dom,sam,każda,muzyka

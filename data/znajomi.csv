@@ -1,0 +1,5 @@
+id,imie,przewiniecia,limit,status,wolny
+F1,Kuba,50,50,po limicie,tak
+F2,Maja,22,40,spacer 15 min,nie
+F3,Bartek,12,40,w limicie,tak
+F4,Zosia,35,45,w limicie,tak

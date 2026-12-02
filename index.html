@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171A3A">
+<title>Ostatnia Rolka – ostatnia rolka, a potem coś lepszego</title>
+<meta name="description" content="Ostatnia Rolka blokuje krótkie wideo po ustalonej liczbie przewinięć i proponuje 3 aktywności dobrane przez AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/ikona.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="phone" id="app" aria-live="polite"></div>
+<aside class="demo" id="demo" hidden aria-label="Panel demo">
+  <div class="demo-head"><strong>Tryb demo</strong><button class="link" data-act="demo-close">zamknij</button></div>
+  <div class="demo-grid">
+    <button data-act="demo-scroll10">+10 przewinięć</button>
+    <button data-act="demo-scrollmax">Do limitu</button>
+    <button data-act="demo-nextday">Następny dzień</button>
+    <label>Godzina <input type="range" min="6" max="23" step="1" id="demo-hour"></label>
+    <label>Pogoda
+      <select id="demo-weather"><option value="auto">Prawdziwa (Open-Meteo)</option><option value="sun">Słońce, 14°C</option><option value="rain">Deszcz, 7°C</option><option value="cold">Zimno, -3°C</option></select>
+    </label>
+    <button data-act="demo-reset" class="danger">Reset danych</button>
+  </div>
+  <p class="demo-note" id="demo-note"></p>
+</aside>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
