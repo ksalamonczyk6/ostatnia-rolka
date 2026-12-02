@@ -2,7 +2,7 @@
 
 **Ostatnia rolka, a potem coś lepszego.** Aplikacja, która po ustalonej liczbie przewinięć krótkich filmików blokuje feed i proponuje 3 aktywności na 5–15 minut dobrane przez AI. Projekt zespołu DoomStop (Kamil Salamończyk, Bartosz M., Jakub Puszczyński, Jakub Seemann) na kurs Generatywnej AI, ścieżka startupowa.
 
-**Wersja na żywo:** https://ksalamonczyk6.github.io/ostatnia-rolka/ (tryb demo: dodaj `?demo` na końcu adresu)
+**Wersja na żywo:** https://ostatnia-rolka.vercel.app/ (zapas: https://ksalamonczyk6.github.io/ostatnia-rolka/). Tryb demo: dodaj `?demo` na końcu adresu.
 
 ## Jak działa
 1. Ustawiasz dzienny limit przewinięć i zainteresowania.
