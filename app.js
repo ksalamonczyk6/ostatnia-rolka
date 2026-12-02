@@ -239,10 +239,10 @@ function nav(active) {
 function render() {
   ensureDay();
   const app = $('#app');
-  if (!S.onboarded) { app.innerHTML = viewOnboarding(); return; }
+  if (!S.onboarded) { app.innerHTML = viewOnboarding(); document.body.classList.toggle('demo-open', !$('#demo').hidden); return; }
   if (S.screen === 'feed' && blocked()) S.screen = 'block';
   const v = { home: viewHome, feed: viewFeed, block: viewBlock, activity: viewActivity, friends: viewFriends, summary: viewSummary, settings: viewSettings }[S.screen] || viewHome;
-  app.innerHTML = v(); save();
+  app.innerHTML = v(); document.body.classList.toggle('demo-open', !$('#demo').hidden); save();
   if (S.screen === 'block' && !S.lastSuggest) $('#ctx-form')?.scrollIntoView({ block: 'nearest' });
 }
 function viewOnboarding() {
